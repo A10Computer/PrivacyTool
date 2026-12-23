@@ -7,6 +7,8 @@
 
 Schaltet Telemetrie, Werbung und KI-Funktionen von Windows 10 und 11 ab. Jede Einstellung einzeln, jede Änderung lässt sich zurücknehmen. Eine EXE, keine Installation.
 
+Download: https://alpha10.de/tools/Alpha10-Windows-Privacy-Tool.php
+
 [English below](#english)
 
 ## Was das Tool macht
@@ -23,7 +25,7 @@ Defender, SmartScreen, Firewall und Windows Update fasst das Tool nicht an.
 
 ## Start
 
-`Alpha10-Windows-Privacy-Tool.exe` starten, Haftungsausschluss, Datenschutz und Lizenz bestätigen. Für Einstellungen, die den ganzen PC betreffen, links unten „Als Administrator starten“.
+`Download: https://alpha10.de/tools/Alpha10-Windows-Privacy-Tool.php - Alpha10-Windows-Privacy-Tool.exe` starten, Haftungsausschluss, Datenschutz und Lizenz bestätigen. Für Einstellungen, die den ganzen PC betreffen, links unten „Als Administrator starten“.
 
 Voraussetzung: Windows 10 oder 11 mit .NET Framework 4.8 (ab Windows 10 1903 enthalten). Ausführliche Anleitung: [Anleitung.pdf](Anleitung.pdf)
 
@@ -33,7 +35,7 @@ Das Tool sendet nichts, es gibt keine Update-Prüfung und kein Konto. Sicherunge
 
 ## Lizenz
 
-Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung (Unternehmen, Selbstständige, Firmengeräte) nur mit schriftlicher Erlaubnis, Anfrage über [alpha10.de](https://alpha10.de). Die EXE darf unverändert und kostenlos weitergegeben werden. Volltext: [LICENSE.txt](LICENSE.txt)
+Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung (Unternehmen, Selbstständige, Firmengeräte) nur mit schriftlicher Erlaubnis, Anfrage über [alpha10.de](https://alpha10.de). Die EXE darf unverändert und kostenlos weitergegeben werden.
 
 Nutzung auf eigene Gefahr.
 
@@ -49,7 +51,9 @@ If a Windows update turns something back on, the tool reports it at the next sta
 
 Run `Alpha10-Windows-Privacy-Tool.exe` and accept the disclaimer, privacy notice and license. For system-wide settings use "Run as administrator" at the bottom left. Needs Windows 10 or 11 with .NET Framework 4.8. The tool sends no data; everything stays in `%APPDATA%\Alpha10\PrivacyTool`.
 
-License: freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, ask via [alpha10.de](https://alpha10.de). See [LICENSE.txt](LICENSE.txt). Use at your own risk.
+License: freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, ask via [alpha10.de](https://alpha10.de). 
+
+Download: https://alpha10.de/tools/Alpha10-Windows-Privacy-Tool.php
 
 ---
 
